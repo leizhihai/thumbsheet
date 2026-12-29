@@ -1,0 +1,57 @@
+{
+  "name": "thumbsheet",
+  "version": "0.1.0",
+  "description": "批量给视频抽帧生成缩略图拼图（contact sheet）+ 可筛选的素材索引页：按方向/时长/分辨率快速选片",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "tsc",
+    "pretest": "npm run build",
+    "test": "node --test test/sheet.test.mjs",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "keywords": [
+    "video",
+    "thumbnail",
+    "contact-sheet",
+    "ffmpeg",
+    "素材",
+    "选片",
+    "剪辑"
+  ],
+  "author": "leizhihai",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "thumbsheet": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./dist/index.js",
+    "./core": "./dist/core.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leizhihai/thumbsheet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leizhihai/thumbsheet/issues"
+  },
+  "homepage": "https://github.com/leizhihai/thumbsheet#readme",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  }
+}
